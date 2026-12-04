@@ -1,0 +1,22 @@
+{
+  "old_hermit": {
+    "name": "Old Hermit",
+    "color": "#6E6E6E",
+    "intro": "You there! I haven't seen a newcomer in thirty years. This forest... it remembers. Be careful what you cut."
+  },
+  "merchant": {
+    "name": "Merchant Cael",
+    "color": "#D4A017",
+    "intro": "Ah, a fresh face! Bring me pelts, ore, and relics — I pay fair in Timber Coins."
+  },
+  "blacksmith": {
+    "name": "Smith Borin",
+    "color": "#8B6B4A",
+    "intro": "Steel sings only when it's forged by honest hands. Show me iron, and I'll show you fire."
+  },
+  "tribal_elder": {
+    "name": "Elder Nima",
+    "color": "#4A7C3F",
+    "intro": "The Timberkin walked this forest long before the axes came. Some roots still remember our songs."
+  }
+}
