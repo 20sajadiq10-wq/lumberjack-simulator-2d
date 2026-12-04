@@ -1,0 +1,37 @@
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #0a0a0a; font-family: 'Courier New', monospace; color: #eee; }
+#game-root { position: fixed; inset: 0; overflow: hidden; }
+#game-canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; image-rendering: crisp-edges; background: #1A2A1A; }
+.hidden { display: none !important; }
+
+#loading-screen {
+  position: fixed; inset: 0; background: #1A2A1A;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 9999; transition: opacity 0.5s;
+}
+.loading-title { font-size: 32px; font-weight: bold; letter-spacing: 4px; color: #D4A017; text-shadow: 2px 2px 0 #000; }
+.loading-sub { font-size: 14px; letter-spacing: 6px; color: #4A7C3F; margin-top: 6px; }
+.loading-spin {
+  margin-top: 32px; width: 40px; height: 40px;
+  border: 4px solid #4A7C3F; border-top-color: #D4A017; border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+#toast-container {
+  position: absolute; top: 90px; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; gap: 6px; pointer-events: none; z-index: 100;
+}
+.toast {
+  background: rgba(0,0,0,0.85); color: #D4A017; padding: 8px 16px;
+  border: 2px solid #4A7C3F; border-radius: 4px; font-size: 13px;
+  animation: toastIn 0.3s ease, toastOut 0.3s ease 1.7s forwards;
+}
+@keyframes toastIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes toastOut { to { opacity: 0; transform: translateY(-10px); } }
+
+#interact-hint {
+  position: absolute; bottom: 170px; right: 24px;
+  background: rgba(0,0,0,0.7); border: 2px solid #D4A017;
+  padding: 6px 12px; font-size: 12px; border-radius: 4px; color: #D4A017;
+}
