@@ -1,0 +1,120 @@
+[
+  {
+    "id": "mq_01",
+    "title": "A New Beginning",
+    "desc": "Chop 5 logs to prove you're worthy of the old cabin.",
+    "giver": "old_hermit",
+    "objectives": [{ "type": "chop_tree", "count": 5, "label": "Chop trees" }],
+    "rewards": { "xp": 30, "coins": 20, "items": [{ "id": "bread", "count": 3 }] },
+    "next": "mq_02"
+  },
+  {
+    "id": "mq_02",
+    "title": "Wolf at the Door",
+    "desc": "Clear 3 wolves prowling near the cabin.",
+    "giver": "old_hermit",
+    "objectives": [{ "type": "kill_enemy", "target": "wolf", "count": 3, "label": "Wolves slain" }],
+    "rewards": { "xp": 60, "coins": 40, "items": [{ "id": "health_potion", "count": 2 }] },
+    "next": "mq_03"
+  },
+  {
+    "id": "mq_03",
+    "title": "Tools of the Trade",
+    "desc": "Craft a Steel Axe to speed up your work.",
+    "giver": "blacksmith",
+    "objectives": [{ "type": "craft_item", "target": "axe_steel", "count": 1, "label": "Steel Axe crafted" }],
+    "rewards": { "xp": 100, "coins": 80, "items": [{ "id": "iron_sword", "count": 1 }] },
+    "next": "mq_04"
+  },
+  {
+    "id": "mq_04",
+    "title": "Echoes in the Marsh",
+    "desc": "Speak with the tribal elder of Moonlit Marsh.",
+    "giver": "tribal_elder",
+    "objectives": [{ "type": "talk_npc", "target": "tribal_elder", "count": 1, "label": "Talk to Elder Nima" }],
+    "rewards": { "xp": 80, "coins": 50 },
+    "next": "mq_05"
+  },
+  {
+    "id": "mq_05",
+    "title": "Wraiths of the Grove",
+    "desc": "Defeat 3 Forest Wraiths plaguing the Ancient Grove.",
+    "giver": "tribal_elder",
+    "objectives": [{ "type": "kill_enemy", "target": "forest_wraith", "count": 3, "label": "Wraiths banished" }],
+    "rewards": { "xp": 150, "coins": 120, "items": [{ "id": "wraith_essence", "count": 3 }] },
+    "next": "mq_06"
+  },
+  {
+    "id": "mq_06",
+    "title": "Forging the Enchanted",
+    "desc": "Craft the Enchanted Axe to truly become one with the forest.",
+    "giver": "blacksmith",
+    "objectives": [{ "type": "craft_item", "target": "axe_enchanted", "count": 1, "label": "Enchanted Axe forged" }],
+    "rewards": { "xp": 400, "coins": 500, "items": [{ "id": "ancient_relic", "count": 1 }] },
+    "next": "mq_07"
+  },
+  {
+    "id": "mq_07",
+    "title": "The Rootbound Titan",
+    "desc": "Defeat the Rootbound Titan and free the Ancient Grove.",
+    "giver": "tribal_elder",
+    "objectives": [{ "type": "kill_enemy", "target": "rootbound_titan", "count": 1, "label": "Titan defeated" }],
+    "rewards": { "xp": 1000, "coins": 2000, "items": [{ "id": "ancient_relic", "count": 5 }] }
+  },
+  {
+    "id": "sq_hunter",
+    "title": "Hunter's Trophy",
+    "desc": "Bring 5 wolf pelts to Merchant Cael.",
+    "giver": "merchant",
+    "objectives": [{ "type": "collect_item", "target": "wolf_pelt", "count": 5, "label": "Wolf pelts collected" }],
+    "rewards": { "xp": 60, "coins": 100 }
+  },
+  {
+    "id": "sq_herbalist",
+    "title": "Herb Gathering",
+    "desc": "Collect 10 herb leaves.",
+    "giver": "old_hermit",
+    "objectives": [{ "type": "collect_item", "target": "herb_leaf", "count": 10, "label": "Herbs gathered" }],
+    "rewards": { "xp": 40, "coins": 30, "items": [{ "id": "health_potion", "count": 1 }] }
+  },
+  {
+    "id": "sq_smelter",
+    "title": "Iron Will",
+    "desc": "Smelt 5 iron ingots for Smith Borin.",
+    "giver": "blacksmith",
+    "objectives": [{ "type": "craft_item", "target": "iron_ingot", "count": 5, "label": "Ingots smelted" }],
+    "rewards": { "xp": 90, "coins": 120 }
+  },
+  {
+    "id": "sq_woodcutter",
+    "title": "Lumber Jacked",
+    "desc": "Chop 20 trees in a single session.",
+    "giver": "merchant",
+    "objectives": [{ "type": "chop_tree", "count": 20, "label": "Trees chopped" }],
+    "rewards": { "xp": 70, "coins": 60 }
+  },
+  {
+    "id": "sq_goblin_bane",
+    "title": "Goblin Bane",
+    "desc": "Slay 5 Wood Goblins.",
+    "giver": "old_hermit",
+    "objectives": [{ "type": "kill_enemy", "target": "wood_goblin", "count": 5, "label": "Goblins slain" }],
+    "rewards": { "xp": 80, "coins": 70 }
+  },
+  {
+    "id": "sq_bear_hunt",
+    "title": "Might of the Forest",
+    "desc": "Defeat 2 Black Bears.",
+    "giver": "merchant",
+    "objectives": [{ "type": "kill_enemy", "target": "bear", "count": 2, "label": "Bears defeated" }],
+    "rewards": { "xp": 120, "coins": 150, "items": [{ "id": "bear_fur", "count": 2 }] }
+  },
+  {
+    "id": "sq_relic_seeker",
+    "title": "Relic Seeker",
+    "desc": "Find 3 Ancient Relics from the Titan's domain.",
+    "giver": "tribal_elder",
+    "objectives": [{ "type": "collect_item", "target": "ancient_relic", "count": 3, "label": "Relics found" }],
+    "rewards": { "xp": 500, "coins": 500 }
+  }
+]
