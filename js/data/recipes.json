@@ -1,0 +1,14 @@
+[
+  { "id": "planks", "output": "wood_plank", "count": 2, "ingredients": { "wood_log": 1 }, "xp": 3 },
+  { "id": "bread", "output": "bread", "count": 1, "ingredients": { "herb_leaf": 1, "mushroom": 1 }, "xp": 4 },
+  { "id": "potion", "output": "health_potion", "count": 1, "ingredients": { "herb_leaf": 3, "sap": 1 }, "xp": 8 },
+  { "id": "brew", "output": "stamina_brew", "count": 1, "ingredients": { "herb_leaf": 2, "mushroom": 2 }, "xp": 8 },
+  { "id": "steel_axe", "output": "axe_steel", "count": 1, "ingredients": { "wood_plank": 3, "iron_ingot": 2 }, "xp": 30 },
+  { "id": "enchant_axe", "output": "axe_enchanted", "count": 1, "ingredients": { "axe_steel": 1, "resin": 5, "wraith_essence": 2 }, "xp": 100 },
+  { "id": "ingot", "output": "iron_ingot", "count": 1, "ingredients": { "iron_ore": 2 }, "xp": 10 },
+  { "id": "shield", "output": "wooden_shield", "count": 1, "ingredients": { "wood_plank": 4, "rope": 2 }, "xp": 20 },
+  { "id": "sword", "output": "iron_sword", "count": 1, "ingredients": { "iron_ingot": 3, "wood_plank": 2 }, "xp": 40 },
+  { "id": "lantern", "output": "lantern", "count": 1, "ingredients": { "wood_plank": 2, "iron_ingot": 1, "sap": 2 }, "xp": 25 },
+  { "id": "rope", "output": "rope", "count": 2, "ingredients": { "herb_leaf": 2, "sap": 1 }, "xp": 5 },
+  { "id": "campfire", "output": "campfire_kit", "count": 1, "ingredients": { "wood_log": 5, "iron_ore": 1 }, "xp": 15 }
+]
