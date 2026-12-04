@@ -1,0 +1,32 @@
+[
+  {
+    "id": "wolf", "name": "Forest Wolf", "hp": 30, "damage": 8, "speed": 90,
+    "aggroRange": 220, "xp": 12, "coins": 4, "color": "#6E6E6E", "size": 22,
+    "desc": "A swift predator of the woods.",
+    "loot": [{ "id": "wolf_pelt", "count": 1, "chance": 0.6 }]
+  },
+  {
+    "id": "wood_goblin", "name": "Wood Goblin", "hp": 45, "damage": 10, "speed": 70,
+    "aggroRange": 180, "xp": 18, "coins": 8, "color": "#6B8E23", "size": 20,
+    "desc": "Mischievous creature of the trees.",
+    "loot": [{ "id": "goblin_ear", "count": 1, "chance": 0.7 }, { "id": "wood_log", "count": 2, "chance": 0.4 }]
+  },
+  {
+    "id": "bear", "name": "Black Bear", "hp": 100, "damage": 18, "speed": 80,
+    "aggroRange": 200, "xp": 45, "coins": 20, "color": "#2F1F0F", "size": 30,
+    "desc": "A powerful guardian of the forest.",
+    "loot": [{ "id": "bear_fur", "count": 1, "chance": 0.8 }]
+  },
+  {
+    "id": "forest_wraith", "name": "Forest Wraith", "hp": 60, "damage": 14, "speed": 100,
+    "aggroRange": 260, "xp": 40, "coins": 25, "color": "#8A2BE2", "size": 24,
+    "desc": "A vengeful spirit born of old sorrows.",
+    "loot": [{ "id": "wraith_essence", "count": 1, "chance": 0.8 }]
+  },
+  {
+    "id": "rootbound_titan", "name": "Rootbound Titan", "hp": 800, "damage": 35, "speed": 55,
+    "aggroRange": 400, "xp": 500, "coins": 500, "color": "#4A3020", "size": 60,
+    "desc": "The final guardian of Ancient Grove.",
+    "loot": [{ "id": "ancient_relic", "count": 3, "chance": 1 }]
+  }
+]
